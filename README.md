@@ -1,85 +1,80 @@
 # 🐝 Bee Detection App
 
-A computer vision application designed to detect bees in images using a custom-trained **YOLO11** object detection model. Built with **Streamlit**, the app provides an interactive web interface that allows users to upload images and visualize detection results in real time.
+A web-based bee detection application built with **Streamlit** and powered by a custom-trained **YOLO11** object detection model. The app allows users to upload images and detect bees, displaying the results with bounding boxes around identified objects.
 
-## 📌 Overview
+This project explores the application of deep learning and computer vision to insect detection through an interactive and user-friendly interface.
 
-This project demonstrates the application of deep learning and object detection techniques to bee detection. The model analyzes uploaded images, identifies bees, and highlights detected objects using bounding boxes.
-
-The application combines the detection capabilities of YOLO11 with Streamlit's simple and interactive interface, making the model accessible without requiring users to interact directly with the underlying code.
-
-## ✨ Features
+## Features
 
 - Upload images for bee detection.
 - Detect bees using a custom-trained YOLO11 model.
-- Visualize detected bees with bounding boxes.
-- Display model predictions through an interactive interface.
-- Simple and user-friendly web application.
+- Visualize detection results with bounding boxes.
+- Interactive interface built with Streamlit.
+- Sample image included for testing the model.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
-- **Python** — Core programming language.
-- **YOLO11 (Ultralytics)** — Object detection model.
-- **Streamlit** — Web application framework.
-- **OpenCV** — Image processing and visualization.
-- **Pillow** — Image handling.
+- **Python**
+- **YOLO11** — Object detection
+- **Streamlit** — Web application framework
+- **Ultralytics** — YOLO model implementation
+- **uv** — Python package and project management
 
-## 🚀 Getting Started
+## Project Structure
+
+```text
+Bee-Detection/
+│
+├── .gitignore
+├── LICENSE
+├── README.md
+├── app.py
+├── best.pt
+├── pyproject.toml
+├── sample_bees.jpg
+└── uv.lock
+```
+
+## Getting Started
 
 ### Prerequisites
 
-Make sure you have Python installed on your system.
+- Python
+- [uv](https://docs.astral.sh/uv/) package manager
 
 ### Installation
 
 1. Clone the repository:
 
    ```bash
-   git clone <repository-url>
-   cd <repository-name>
+   git clone [<repository-url>](https://github.com/Salma711/bee-detection-app)
+   cd bee-detection-app
    ```
 
-2. Install the required dependencies:
+2. Install the project dependencies using uv:
 
    ```bash
-   pip install -r requirements.txt
+   uv sync
    ```
 
-3. Make sure your trained YOLO11 model weights are available in the project directory.
+### Running the Application
 
-### Run the Application
-
-Start the Streamlit application using:
+Launch the Streamlit app:
 
 ```bash
-streamlit run app.py
+uv run streamlit run app.py
 ```
 
-The application will open in your browser, allowing you to upload images and run bee detection.
+The application will open in your browser, where you can upload an image and run bee detection.
 
-## 📂 Project Structure
+## Model
 
-```text
-Bee-Detection/
-│
-├── app.py              # Streamlit application
-├── best.pt             # Trained YOLO11 model weights
-├── requirements.txt     # Project dependencies
-└── README.md            # Project documentation
-```
+The application uses a custom-trained YOLO11 object detection model. The trained weights are stored in `best.pt` and are used to perform inference on uploaded images.
 
-*Note: Update the file structure according to your actual project.*
+## Sample Image
 
-## 🧠 Model
+The repository includes `sample_bees.jpg`, which can be used to test the application's detection capabilities.
 
-The application uses a custom-trained YOLO11 object detection model. The model was trained to identify bees in images and generate predictions based on learned visual features.
+## License
 
-The trained weights are loaded into the application to perform inference on uploaded images.
-
-## 🎯 Project Objective
-
-The main objective of this project is to explore the use of deep learning and computer vision for automated bee detection, while providing an accessible interface for testing and visualizing model predictions.
-
-## 👩‍💻 Author
-
-Developed as a computer vision and deep learning project.
+This project is licensed under the terms specified in the `LICENSE` file.
