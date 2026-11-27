@@ -61,7 +61,7 @@ st.markdown(
 
 st.markdown(
     '<p class="subtitle">'
-    'An object detection application powered by your trained YOLO11 model.'
+    'An object detection application trained on YOLO11 model.'
     '</p>',
     unsafe_allow_html=True
 )
