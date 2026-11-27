@@ -4,6 +4,10 @@ A web-based bee detection application built with **Streamlit** and powered by a 
 
 This project explores the application of deep learning and computer vision to insect detection through an interactive and user-friendly interface.
 
+## 🚀 Live Demo
+
+Try the application here: [Bee Detection App](https://bee-detection-app.streamlit.app/)
+
 ## Features
 
 - Upload images for bee detection.
