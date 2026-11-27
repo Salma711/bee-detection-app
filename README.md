@@ -47,7 +47,7 @@ Bee-Detection/
 1. Clone the repository:
 
    ```bash
-   git clone [<repository-url>](https://github.com/Salma711/bee-detection-app)
+   git clone https://github.com/Salma711/bee-detection-app
    cd bee-detection-app
    ```
 
